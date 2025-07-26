@@ -1,0 +1,12 @@
+
+var globalParams = {};
+var appVersion = "2.0.5";
+globalParams = {
+    
+    baseUrl: 'http://localhost:9000',
+    //baseUrl: 'https://apps.intelect.co.il'
+    //baseUrl: 'https://intelectdevelopwebapp-test.azurewebsites.net'
+    
+  
+};
+

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no, width=device-width">
+  <!-- <meta http-equiv="Content-Security-Policy" content="default-src gap: file://* *; script-src 'self' 'unsafe-inline' 'unsafe-eval' *; style-src  'self' 'unsafe-inline' *;img-src 'self' https://csi.gstatic.com data:;connect-src 'self' http://192.168.1.18:8888 https://ssl.gstatic.com https://build.phonegap.com http://intelectsb.cloudapp.net https://apps.intelect.co.il http://192.168.1.222:81 http://localhost:81 http://127.0.0.1:81 http://placehold.it content://media/external/images/media *"> -->
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src *;   img-src * 'self' data: https:; script-src 'self' 'unsafe-inline' 'unsafe-eval' *;   style-src  'self' 'unsafe-inline' *">
+  <title></title>
+
+
+  <link href="lib/ionic/css/ionic.css" rel="stylesheet">
+
+
+  <script src="lib/ionic/js/ionic.bundle.min.js"></script>
+  <script src="js/ng-cordova.min.js"></script>
+  <!-- cordova script (this will be a 404 during development) -->
+  <!-- <script src="cordova.js"></script> -->
+  <script src="scripts/central.util.js"></script>
+  <!-- <script src="scripts/moment-with-locales.min.js"></script> -->
+  <!-- <script src="scripts/lodash.compat.min.js"></script> -->
+  <!-- <script src="scripts/JsBarcode.all.min.js"></script> -->
+  <!-- <script src="scripts/angular-barcode.js"></script> -->
+  <!-- <script src="scripts/signature_pad.min.js"></script> -->
+  <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.4.3/axe.min.js"></script> -->
+
+
+
+  <!-- your app's js -->
+  <script src="js/app.js"></script>
+
+
+  <script src="js/controller/invitationController.js"></script>
+  <script src="js/controller/categoryController.js"></script>
+  <script src="js/controller/companyController.js"></script>
+  <script src="js/controller/searchResultsController.js"></script>
+
+
+
+
+
+  <script src="js/controller/menuController.js"></script>
+  <script src="js/controller/homeController.js"></script>
+  <script src="js/controller/mapController.js"></script>
+  <!-- 
+    <script src="js/controller/routeOrderController.js"></script>
+    <script src="js/controller/deliveryController.js"></script>
+    <script src="js/controller/deliveryItemController.js"></script>
+    <script src="js/controller/routeItemController.js"></script>
+    <script src="js/controller/aboutController.js"></script>
+    <script src="js/controller/changePasswordController.js"></script>
+    <script src="js/controller/districtController.js"></script>
+    
+    <script src="js/controller/notificationController.js"></script>
+    <script src="js/controller/deliveryItemListController.js"></script>
+    <script src="js/controller/signaturePadController.js"></script>
+    <script src="js/controller/deliveryPointController.js"></script> -->
+  <!--Modules-->
+  <script src="js/modules/geolocation.js"></script>
+  <script src="js/services/angular-local-storage.js"></script>
+  <script src="js/services/userService.js"></script>
+  <script src="js/services/loaderService.js"></script>
+  <script src="js/services/localizeService.js"></script>
+
+
+  <script src="js/directives/sherutHeader.js"></script>
+  <script src="js/directives/iFooter.js"></script>
+
+  <!--<script src="js/services/geolocationService.js"></script>-->
+
+  <!-- <script src="js/services/districtService.js"></script>
+    <script src="js/services/signaturePadService.js"></script>
+    <script src="js/services/assignmentsService.js"></script>
+    <script src="js/services/routeService.js"></script>
+    <script src="js/services/initRouteService.js"></script>
+    <script src="js/services/routeOrderStateService.js"></script>
+    <script src="js/directives/autoFocus.js"></script>
+    <script src="js/services/notificationService.js"></script>
+    <script src="js/services/multiplePopupService.js"></script>
+    <script src="js/services/deliveryItemService.js"></script>
+    <script src="js/services/subscriberService.js"></script>
+    <script src="js/services/cityService.js"></script> -->
+
+  <script src="js/filters.js"></script>
+  <script src="js/interceptor/responseObserver.js"></script>
+
+
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-10908600535"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-10908600535');
+</script>
+
+  <style>
+    .pane,
+    .view {
+      background-color: #000 !important;
+    }
+
+    #NagishLiTrigger {
+      width: 35px !important;
+      ;
+      height: 35px !important;
+      ;
+      /* display: inline-block; */
+      position: absolute !important;
+      ;
+      top: 20px !important;
+      ;
+      left: 0 !important;
+      /* right: 0; */
+      /* left: 0; */
+    }
+
+    .nagishli-trigger-icon {
+      cursor: pointer;
+      /* width: 100%; */
+      /* height: 100%; */
+      text-align: center;
+      line-height: 0;
+      position: relative;
+      color: #fff;
+      font-family: Helvetica,
+        Arial #000,
+        sans;
+      display: inline-block;
+      padding: 0 !important;
+      border-radius: 10%;
+      box-shadow: 0 0 0 2px #fff;
+    }
+
+    .nagishli-trigger-icon:focus img {
+      box-shadow: none !important;
+    }
+
+    input {
+      border-radius: 0;
+    }
+
+    input[type="number"]::-webkit-outer-spin-button,
+    input[type="number"]::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    /* Remove arrows in Firefox */
+    input[type="number"] {
+      -moz-appearance: textfield;
+    }
+
+    /* Optional: Remove border and style input for a cleaner look */
+    input[type="number"] {
+      border: none;
+      outline: none;
+    }
+  </style>
+</head>
+
+<body ng-app="myApp">
+  <ion-nav-view></ion-nav-view>
+  <script src="nagishli_beta.js"></script>
+</body>
+
+</html>

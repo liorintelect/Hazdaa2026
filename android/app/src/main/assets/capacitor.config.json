@@ -1,0 +1,17 @@
+{
+	"appId": "com.intelect.app",
+	"appName": "intelect",
+	"webDir": "www",
+	"bundledWebRuntime": false,
+	"cordova": {
+		"preferences": {
+			"phonegap-version": "cli-7.0.1",
+			"pgb-builder-version": "1",
+			"android-targetSdkVersion": "22",
+			"webviewbounce": "false",
+			"UIWebViewBounce": "false",
+			"DisallowOverscroll": "true",
+			"BackupWebStorage": "none"
+		}
+	}
+}

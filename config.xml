@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<widget id="com.intelect.app" version="2.0.6" xmlns="http://www.w3.org/ns/widgets" xmlns:gap="http://phonegap.com/ns/1.0">
+  <name>אינטלקט</name>
+  <description>
+    Intelect Distribution App
+  </description>
+  <author email="support@Intelect.co.il" href="http://Intelect.co.il/">
+    Intelect.co.il
+  </author>
+
+  <content src="index.html"/>
+  <access origin="*"/>
+  <allow-navigation href="*" />
+  <allow-intent href="*" />
+  <preference name="webviewbounce" value="false"/>
+  <preference name="UIWebViewBounce" value="false"/>
+  <preference name="DisallowOverscroll" value="true"/>
+  <preference name="BackupWebStorage" value="none"/>
+
+  <plugin name="cordova-plugin-camera" spec="2.4.1">
+      <variable name="CAMERA_USAGE_DESCRIPTION" value="Allow app to use your camera" />
+      <variable name="PHOTOLIBRARY_USAGE_DESCRIPTION" value="Allow app to access your photos" />
+  </plugin>
+    <plugin name="cordova-plugin-geolocation" spec="2.1.0" />
+     <plugin name="cordova-plugin-network-information" spec="1.2.0" />
+       <plugin name="cordova-plugin-statusbar" spec="2.1.1" />
+         <plugin name="cordova-plugin-device" spec="1.1.1" />
+  <plugin name="cordova-plugin-whitelist" spec="1.2.1" />
+
+
+</widget>

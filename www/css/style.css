@@ -1,0 +1,312 @@
+html,
+body {
+  height: 100% !important;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  background-color: black;
+  font-family: "Rubik", sans-serif !important;
+  font-optical-sizing: auto;
+  font-size: 16px !important;
+  font-weight: 100 !important;
+}
+
+input {
+  border: 0;
+}
+
+label {
+  margin: 0;
+  /* Remove default margin */
+  padding: 0;
+  /* Remove default padding */
+  border: none;
+  /* Remove any border */
+  background: none;
+  /* Remove background */
+  font: inherit;
+  /* Inherit font properties from parent */
+  color: inherit;
+  /* Inherit text color from parent */
+  display: inline;
+  /* Ensure it is displayed as an inline element */
+  line-height: normal;
+  /* Reset line height to normal */
+  cursor: auto;
+  /* Reset cursor to default */
+}
+
+.background {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-image: url(https://intelect.blob.core.windows.net/images/Mobilel_background_2.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.backgroundThankYou {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-image: url(https://intelect.blob.core.windows.net/images/MobileThanksYou_f.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  top: 0 !important;
+}
+
+
+@media (min-width: 765px) {
+
+  .backgroundThankYou {
+    background-image: url(https://intelect.blob.core.windows.net/images/WEB_1920X1080-03.png);
+    background-size: contain;
+  }
+
+  .backgroundThankYou {
+    margin: 0 auto !important;
+  }
+
+  .inline-form {
+    padding: 10% !important;
+  }
+
+
+}
+
+@media (min-width: 1200px) {
+  .background {
+    margin: 0 auto !important;
+    width: 1020px !important;
+    height: 103vh !important;
+  }
+}
+
+
+
+@media (orientation: landscape) {
+  .background {
+    position: relative;
+    width: 100%;
+    background-image: url(https://intelect.blob.core.windows.net/images/Mobilel_background_2.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: auto;
+  }
+
+  .backgroundThankYou {
+    width: 1080px !important;
+  }
+
+  .banner-image {
+    margin: 0 auto;
+  }
+}
+
+/* Style the banner image */
+.banner-image {
+  position: relative;
+  width: 100%;
+  height: 15%;
+  object-fit: cover;
+  /* Cover the container */
+  display: block;
+  padding: 0 10px;
+}
+
+@media (max-width: 1200px) {
+  .banner-image {
+    width: 90%;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner-image {
+    width: 95%;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner-image {
+    width: 100%;
+  }
+}
+
+.inline-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 5px 25px;
+  direction: rtl;
+}
+
+/* Style for the label */
+.form-label {
+  margin: 0;
+  color: #fff;
+  width: 100px;
+}
+
+/* Style for the input field */
+.form-input {
+  flex: 1;
+  border: 0 0 0 1px solid #ccc;
+  border-bottom: 1px solid #fff !important;
+  background-color: transparent;
+  color: #fff !important;
+  font-size: 20px !important;
+  border-radius: 0 !important;
+
+}
+
+.required-asterisk {
+  color: #fff;
+  font-weight: bold;
+  font-size: 11px;
+  /* Adjust size as needed */
+}
+
+
+.radio-container {
+  direction: ltr;
+
+  input {
+    margin-left: 20px;
+    width: 23px;
+    height: 23px;
+  }
+
+  input::after {
+    background-color: #FFF !important;
+  }
+
+  label {
+    margin-left: 20px;
+  }
+}
+
+
+
+.acssLabal {
+  color: #fff;
+  padding: 0 20px;
+}
+
+
+.radio-button-container {
+  display: flex;
+  align-items: center;
+  direction: rtl;
+}
+
+.radio-label {
+  display: inline-block;
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  background: #fff;
+  position: relative;
+  cursor: pointer;
+  align-self: center;
+}
+
+.radio-label.checked {
+  background: #007bff;
+}
+
+.radio-label.checked::after {
+  content: '';
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  position: absolute;
+  top: 4px;
+  left: 4px;
+}
+
+input[type="submit"] {
+  border: none;
+  background-image: url(https://intelect.blob.core.windows.net/images/Mobilel_Send_btn.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: transparent;
+  cursor: pointer;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 130px;
+  height: 70px;
+  margin-top: 50px;
+  background-color: transparent;
+  margin: 0 auto;
+  display: block;
+  aspect-ratio: 307 / 164;
+}
+
+/* Optional: Add media queries for further responsiveness */
+@media (max-width: 768px) {
+  .submit-button {
+    width: 90%;
+    /* Adjust width for smaller screens */
+  }
+}
+
+/* 
+.radio-checkbox {
+  display: none;
+}
+
+.radio-checkbox-container {}
+
+.radio-checkbox-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+  padding-left: 30px;
+  font-size: 1.3rem;
+  color: #FFF;
+}
+
+.radio-checkbox-label::before {
+  content: '';
+  display: inline-block;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  border: 2px solid #007bff;
+  background-color: #fff;
+}
+
+.radio-checkbox:checked+.radio-checkbox-label::before {
+  background-color: #007bff;
+  border-color: #007bff;
+  box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.2);
+}
+
+.radio-checkbox:checked+.radio-checkbox-label::after {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+} */

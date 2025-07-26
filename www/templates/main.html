@@ -1,0 +1,90 @@
+<style>
+    html,
+    body {
+        height: 100% !important;
+        margin: 0;
+        padding: 0;
+        font-family: 'Roboto', sans-serif !important;
+        overflow-y: auto;
+        background-color: #000 !important;
+    }
+
+    .pane,
+    .view {
+        background-color: #000 !important;
+    }
+
+    .background {
+        height: 100vh;
+        background-image: url("/img/disc/desk2025v1.jpeg") !important;
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+        text-align: center;
+        justify-content: center;
+        margin: 0 auto;
+        align-items: center; /* מוסיף יישור אנכי */
+    }
+
+    .register-button img {
+        max-width: 100%;
+        height: auto;
+    } 
+
+    
+
+    @media (max-width: 1024px) {
+        
+
+        .background {
+            position: relative !important;
+            top: 0 !important;
+            width: 100%;
+            height: 90vh;
+            background-image: url("/img/disc/mobile2025v1.jpg") !important;
+            background-size: cover;
+            background-position: top center;
+            background-repeat: no-repeat;
+        }
+
+        .register-button {
+               bottom: 0px !important;
+        }
+    }
+</style>
+
+<ion-view style="overflow-y: auto;" title="הזמנה לאירוע דיסקונט">
+
+
+    <div class="background">
+
+        <!-- <a ui-sref="app.registration" class="register-button">
+            <img src="/img/disc/register.png" alt="כפתור הרשמה">
+        </a> -->
+        <a ui-sref="app.registration" class="register-button" href="#/app/registration/">
+           
+        </a>
+
+    </div>
+
+
+<style>
+   .register-button {
+    position: fixed;
+    bottom: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 250px;
+    z-index: 1000;
+}
+
+.register-button img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+</style>
+</ion-view>

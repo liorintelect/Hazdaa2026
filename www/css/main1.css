@@ -1,0 +1,810 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&display=swap');
+html,body{ scroll-behavior: smooth;}
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+div.clear {
+	clear:both;
+}
+.iv {
+  width: 100%;
+  background-color: #fff;
+  background-size: cover;
+  font-family: "Heebo", sans-serif;
+  font-weight: 400;
+}
+.header {
+  background-image: url(https://intelect.blob.core.windows.net/images/header-banner.webp) ;
+  height: 1217px;
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 100% auto;
+}
+.limit_reached {
+	font-size: 32px;
+	margin-top: 60px;
+}
+@media screen and (max-width: 768px) {
+  .header {
+    background-image: url(https://intelect.blob.core.windows.net/images/header-home-mobile.webp);
+    background-size: cover;
+    height: 300px;
+  }
+  body.home .header img {
+  	display: none !important;
+  }
+}
+ol,
+ul {
+  list-style: none;
+}
+blockquote,
+q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: '';
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  -webkit-tap-highlight-color: transparent;
+}
+img {
+  border: 0;
+  height: auto;
+  max-width: 100%;
+}
+a {
+  text-decoration: none;
+  color: #000;
+}
+button,
+input,
+textarea {
+  border: 0;
+  outline: 0;
+}
+/* Alignment */
+.alignleft {
+  display: inline;
+  float: left;
+  margin-right: 1.625em;
+}
+.alignright {
+  display: inline;
+  float: right;
+  margin-left: 1.625em;
+}
+.aligncenter {
+  clear: both;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+header {
+  width: 100%;
+}
+header .container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 80px;
+  position: relative;
+}
+header .container.page .mobile {
+	display: none;
+}
+@media screen and (max-width: 768px) {
+  header .container {
+    padding: 20px 50px;
+  }
+  header .container.page {
+    padding: 0;
+		margin: 0 -20px;
+		width: calc(100% + 40px);
+  }
+  header .container.page .desktop {
+  	display: none !important;
+  }
+  header .container.page .mobile {
+  	display: block;
+  }
+}
+header .container img {
+  flex: none;
+}
+header .container img.logo-left {
+  width: 321px;
+  margin-top: 10px;
+}
+@media screen and (max-width: 768px) {
+  header .container img.logo-left {
+    width: 150px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .container.page, body:not(.home) .home {
+    display: none !important;
+  }
+}
+
+
+header .container img.logo-center {
+  width: auto;
+  transition: 0.5s;
+  left: 0;
+  right: 0;
+  margin-left: auto;
+  margin-right: auto;
+  top: 30px;
+}
+header .container img.logo-heading {
+	width: auto;
+	margin-top: 50px;
+}
+header .container img.logo-center.start {
+  width: 567px;
+  top: 150px;
+}
+@media screen and (max-width: 768px) {
+  header .container img.logo-center.start {
+    width: 292px;
+    top: 95px;
+  }
+}
+#home-heading {
+	text-align: center;
+	margin: 0 auto 60px;
+	width: 65%;
+}
+@media screen and (max-width: 768px) {
+	#home-heading {
+		padding: 0 20px;
+		width: 100%;
+		margin-bottom: 10px;
+	}
+}
+.event-list {
+	text-align: center;
+	width: 61%;
+	margin: 0 auto;
+}
+@media screen and (max-width: 768px) {
+	.event-list {
+		width: 100%;
+	}
+}
+.event {
+	position: relative;
+	margin-bottom: 60px;
+	background-color: #002662;
+	border-radius: 30px;
+}
+i.bullet {
+	display: inline-block;
+  background-image: url(https://intelect.blob.core.windows.net/images/bullet.png);
+  background-color: transparent;
+  width: 25px;
+  height: 24px;
+  background-size: cover;
+}
+.featured-event {
+	width: 100%;
+}
+@media screen and (max-width: 768px) {
+	.featured-event {
+		max-height: 105px;
+		margin-bottom: 40px;
+	}
+}
+.simple-event {
+	width: calc(50% - 12.5px);
+	float: right;
+}
+.simple-event:nth-child(3), .simple-event:nth-child(6) {
+	margin-right: 25px;
+}
+/*
+.simple-event:last-child {
+	clear: both;
+	float: none;
+	margin: 0 auto;
+}
+*/
+@media screen and (max-width: 768px) {
+	.simple-event {
+		float:none;
+		width: calc(100% - 40px);
+		margin: 0 20px 40px !important;
+		max-height: 124px;
+	}
+}
+.event-btn {
+  background-color: transparent;
+  background-image: url(https://intelect.blob.core.windows.net/images/event-btn.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+	width: 101px;
+	height: 32px;
+	font-size: 20px;
+	display: inline-block;
+	transition: opacity 1s ease-out;
+	left: calc(50% - 51px);
+  
+}
+@media screen and (max-width: 768px) {
+	.event .event-btn {
+		width: 70px;
+		height: 22px;
+		left: calc(50% - 35px);
+	}
+}
+.event .event-btn:hover {
+	opacity: 0.8;
+}
+header .container img.logo-right {
+  width: 197px;
+}
+#main.two-parts {
+	display: flex;
+  text-align: center;
+  min-height: 100vh;
+}
+#main h1 {
+	font-family: "Heebo", sans-serif;
+	color: #002662;
+	font-weight: bold;
+	font-size: 100px;
+}
+@media screen and (max-width: 768px) {
+	#main h1 {
+		font-weight: bold;
+		font-size: 80px;
+	}
+}
+#main .event-form{
+  background-image: url(https://intelect.blob.core.windows.net/images/event-bg.webp);
+	width: 61%;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+#main .event-info {
+  width: 750px;
+  background-image: url(https://intelect.blob.core.windows.net/images/event-bg-right.webp);
+  padding: 350px 160px 60px;
+  background-size: cover;
+	background-repeat: no-repeat;
+}
+@media screen and (max-width: 768px) {
+	#main .event-form {
+		width: 100%;
+	}
+	#main .event-info {
+		display: none;
+	}
+}
+main {
+  padding-top: 255px;
+}
+.main {
+	padding-top: 0;
+  background-color: transparent;
+  background-image: url(https://intelect.blob.core.windows.net/images/bg-footer.webp);
+  background-position: left bottom;
+  background-repeat: no-repeat;
+  margin-top: -452px;
+  padding-bottom: 60px;
+}
+@media screen and (max-width: 768px) {
+  .main {
+		background-image: url(https://intelect.blob.core.windows.net/images/main-bg-mobile.webp);
+    padding: 30px 20px;
+    margin-top: -90px;
+  }
+}
+main.form-window {
+  height: calc(100vh - 138px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .main-text {
+  padding: 0 80px 0;
+  text-align: center;
+  color: #fff;
+}
+@media screen and (max-width: 768px) {
+  main .main-text {
+    padding: 0 20px 0;
+  }
+}
+main .main-text h2 {
+  font-weight: 700;
+  font-size: 64px;
+}
+@media screen and (max-width: 768px) {
+  main .main-text h2 {
+    font-size: 32px;
+  }
+}
+main .main-text h1 {
+  font-weight: 900;
+  font-size: 148px;
+  background: linear-gradient(to bottom, #DFB257 25%, #F7EDA1 64%, #BB8A3F 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  line-height: 160px;
+  position: relative;
+  top: -40px;
+}
+@media screen and (max-width: 768px) {
+  main .main-text h1 {
+    font-size: 72px;
+    line-height: 72px;
+    top: -12px;
+    margin-bottom: 18px;
+  }
+}
+main .main-text p {
+  font-weight: 400;
+  font-size: 36px;
+  margin-bottom: 4px;
+}
+@media screen and (max-width: 768px) {
+  main .main-text p {
+    font-size: 24px;
+    margin-bottom: 6px;
+  }
+}
+main .main-text .date-block {
+  margin: 90px 0 130px;
+}
+@media screen and (max-width: 768px) {
+  main .main-text .date-block {
+    margin: 40px 0 59px;
+  }
+}
+main .main-text .date-block h3 {
+  font-size: 64px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+@media screen and (max-width: 768px) {
+  main .main-text .date-block h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+}
+main .main-text .date-block h3 span {
+  font-family: "Anybody", sans-serif;
+  font-weight: 900;
+}
+main .main-text .wp-block-button.open-form {
+  margin: 90px auto 118px;
+}
+@media screen and (max-width: 768px) {
+  main .main-text .wp-block-button.open-form {
+    margin: 49px auto 69px;
+  }
+}
+main .main-text .wp-block-button.open-form a {
+  padding: 10px 32px;
+  background: linear-gradient(to bottom, #DFB257 25%, #F7EDA1 64%, #BB8A3F 100%);
+  cursor: pointer;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  color: #000;
+}
+@media screen and (max-width: 768px) {
+  main .main-text .wp-block-button.open-form a {
+    font-size: 24px;
+  }
+}
+main .main-text .bottom-text {
+  padding: 15px;
+  background: linear-gradient(269.54deg, #dfb257 14.01%, #f7eda1 52%, #bb8a3f 90.88%);
+  margin: 0 -80px;
+}
+@media screen and (max-width: 768px) {
+  main .main-text .bottom-text {
+    margin: 0 -20px;
+    padding: 20px 35px;
+  }
+}
+main .main-text .bottom-text p {
+  margin: 0;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 49px;
+  text-align: center;
+  color: #05092F !important;
+}
+@media screen and (max-width: 768px) {
+  main .main-text .bottom-text p {
+    font-size: 24px;
+    line-height: normal;
+  }
+}
+main .main-text p.copyright {
+  margin: 30px 0 34px;
+  font-size: 24px;
+}
+@media screen and (max-width: 768px) {
+  main .main-text p.copyright {
+    margin: 20px 0;
+    font-size: 16px;
+  }
+}
+#main .form_user_registration_wrapper {
+  width: 100%;
+  margin: 0 auto;
+  padding-left: 19%;
+  padding-right: 6%;
+}
+main .form_user_registration_wrapper .validation-error {
+  display: block;
+  text-align: center;
+  color: red;
+}
+.form_user_registration_wrapper .registration-error {
+  text-align: center;
+  color: #fff;
+}
+@media screen and (max-width: 768px) {
+  #main .form_user_registration_wrapper {
+    width: 100%;
+    padding: 0 20px;
+  }
+}
+main .form_user_registration_wrapper h2 {
+  font-size: 24px;
+  text-align: center;
+  color: #fff;
+}
+@media screen and (max-width: 768px) {
+  main .form_user_registration_wrapper h2 {
+    font-size: 18px;
+  }
+}
+main .form_user_registration_wrapper p label {
+  width: 100%;
+  display: flex;
+  flex-direction: row-reverse;
+  border-bottom: 1px solid #273E80;
+  padding: 31px 0 16px;
+  font-size: 24px;
+  color: #fff;
+}
+main .form_user_registration_wrapper p label.error {
+  border-color: #f00;
+}
+@media screen and (max-width: 768px) {
+  main .form_user_registration_wrapper p label {
+    padding: 30px 0 10px;
+    font-size: 18px;
+    white-space: nowrap;
+  }
+}
+#main .form_user_registration_wrapper {
+	color: #002662;
+}
+#main .form_user_registration_wrapper p input {
+  flex: 1;
+  margin-right: 10px;
+  background-color: transparent;
+  color: #002662;
+  font-size: 30px;
+  direction: rtl;
+  border-bottom: 1px solid #002662;
+  line-height: 60px;
+  width: 100%;
+  margin-bottom: 18px;
+  padding-right: 5px;
+  background-repeat: no-repeat;
+	background-position: right 5px center;
+}
+#main .form_user_registration_wrapper p input::placeholder {
+	color: #002662;
+	font-family: "Heebo", sans-serif;
+	font-weight: 400;
+}
+
+/*
+#main .form_user_registration_wrapper p input[name=user_name] {
+	background-image: url(https://intelect.blob.core.windows.net/images/form-fields/user_name.png);
+}
+#main .form_user_registration_wrapper p input[name=user_passport] {
+	background-image: url(https://intelect.blob.core.windows.net/images/form-fields/user_passport.png);
+}
+#main .form_user_registration_wrapper p input[name=user_personnel] {
+	background-image: url(https://intelect.blob.core.windows.net/images/form-fields/user_personnel.png);
+}
+#main .form_user_registration_wrapper p input[name=user_phone] {
+	background-image: url(https://intelect.blob.core.windows.net/images/form-fields/user_phone.png);
+}
+#main .form_user_registration_wrapper p input[name=user_email] {
+	background-image: url(https://intelect.blob.core.windows.net/images/form-fields/user_email.png);
+}
+*/
+#main .form_user_registration_wrapper p .volunteer-label {
+	display: block;
+	height: 22px;
+	margin-bottom: 30px;
+	margin-top: 33px;
+	padding-right: 5px;
+	text-align: right;
+}
+#main .form_user_registration_wrapper p.radio-container {
+	text-align: right;
+	display: flex;
+	justify-content: flex-end;
+	padding-right: 5px;
+	margin-top: 40px;
+	margin-bottom: 40px;
+}
+@media screen and (max-width: 768px) {
+	#main .form_user_registration_wrapper p.organization.radio-container {
+		flex-wrap: wrap;
+	}
+}
+#main .form_user_registration_wrapper p label.radio-label {
+	display: inline-flex;
+	align-items: center;
+	justify-content: right;
+}
+#main .form_user_registration_wrapper p.volunteer-type label.radio-label span {
+	font-size: 18px;
+	font-weight: bold;
+}
+@media screen and (max-width: 1601px) {
+	#main .form_user_registration_wrapper p.radio-container.volunteer-type {
+		flex-direction:column-reverse;
+	}
+	#main .form_user_registration_wrapper p.volunteer-type label.radio-label {
+		display: flex;
+	}
+	#main .form_user_registration_wrapper p.volunteer-type label.radio-label:not(:first-child) {
+		margin-bottom: 10px;
+	}
+}
+
+#main .form_user_registration_wrapper p label.radio-label:not(:first-child) {
+	margin-left: 18px;
+}
+#main .form_user_registration_wrapper p label.radio-label[for=vol1] {
+}
+#main .form_user_registration_wrapper p label.radio-label[for=vol2] {
+}
+#main .form_user_registration_wrapper p label.radio-label[for=vol3] img {
+	margin-top: 2.4px;
+}
+#main .form_user_registration_wrapper p label.radio-label input[type="radio"]{
+  -webkit-appearance: none;
+  appearance: none;
+  background-color: #fff;
+  margin: 0;
+  font: inherit;
+  color: currentColor;
+  width: 23px;
+  height: 23px;
+  max-width: 23px;
+  min-width: 23px;
+  border: 1px solid #002662;
+  border-radius: 50%;
+	margin-left: 4px;
+}
+#main .form_user_registration_wrapper p label.radio-label input[type="radio"]:checked {
+	background-color: #c5a144;
+}
+#main .form_user_registration_wrapper p.organization {
+	display: none;
+}
+#main .form_user_registration_wrapper p.organization.active {
+	display: flex;
+}
+#main .form_user_registration_wrapper p.organization label {
+	width: 145px;
+}
+@media screen and (max-width: 768px) {
+	#main .form_user_registration_wrapper p.organization label[for="org3"],
+	#main .form_user_registration_wrapper p.organization label[for="org4"],
+	#main .form_user_registration_wrapper p.organization label[for="org7"],
+	#main .form_user_registration_wrapper p.organization label[for="org8"] {
+		margin-bottom: 20px;
+	}
+
+}
+
+#main .form_user_registration_wrapper p input:not([type="submit"]):focus,
+#main .form_user_registration_wrapper p input:not([type="submit"]):not([value=""]){
+	background-image: none;
+}
+#main .form_user_registration_wrapper form {
+	margin-top: 100px;
+}
+#main .form_user_registration_wrapper input[type="submit"] {
+  display: inline-block;
+  width: 140px;
+  height: 45px;
+  margin: 87px 0 80px;
+  background-color: #c19c40;
+  cursor: pointer;
+  padding: 0;
+  color: #fff;
+  font-family: 'Heebo', sans-serif;
+  font-weight: 400;
+  font-size: 35px;
+  line-height: 45px;
+  border-radius: 10px;
+}
+@media screen and (max-width: 768px) {
+  main .form_user_registration_wrapper input[type="submit"] {
+    font-size: 24px;
+    margin: 39px auto 0;
+  }
+}
+main .form_user_registration_wrapper div#form-registration-answer {
+  text-align: center;
+  margin-top: 20px;
+  color: #fff;
+}
+#main .thank-you-block {
+  display: none;
+  *padding: 0 6% 0 19%;
+  text-align: center;
+  color: #002662;
+  direction: rtl;
+  margin-top: 120px;
+  font-size: 44px;
+}
+@media screen and (max-width: 768px) {
+  main .thank-you-block {
+    padding: 0 35px;
+  }
+}
+main .thank-you-block p {
+  font-size: 36px;
+  line-height: 49px;
+  max-width: 1017px;
+  margin: 0 auto 32px;
+}
+@media screen and (max-width: 768px) {
+  main .thank-you-block p {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
+#main .form_user_registration_wrapper p.error input {
+	color: #6e1515;
+	border-color: #6e1515;
+}
+.mobile {
+	display: none;
+}
+@media screen and (max-width: 768px) {
+	.desktop {
+		display: none;
+	}
+	.mobile {
+		display: block;
+	}
+}

@@ -1,0 +1,711 @@
+<style>
+    @font-face {
+        font-family: FbOgenRegular;
+        src: url("../fonts/fbOgen/FbOgen-Regular.woff");
+    }
+
+    @font-face {
+        font-family: FbOgenBlack;
+        src: url("../fonts/fbOgen/FbOgen-Black.woff");
+    }
+
+
+    body {
+        font-family: "FbOgenRegular", sans-serif;
+    }
+
+    body.rtl * {
+        direction: rtl;
+    }
+
+    body.rtl {
+        direction: rtl;
+        background-color: #0c1045;
+    }
+
+
+    .simple-page {
+        width: 100%;
+        background-image: url(../img/erakazot_d.png);
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: top center;
+        direction: rtl !important;
+        height: 108vh;
+    }
+
+
+
+
+    .button-container {
+        display: flex;
+        width: 52.083vw;
+        margin: 2.083vw auto 0;
+        justify-content: space-around;
+    }
+
+    .button {
+        font-size: 1.87vw;
+        display: block;
+        width: 23.958vw;
+        height: 2.344vw;
+        background-color: #169dd9;
+        border-radius: 9px;
+        line-height: 2.344vw;
+        text-decoration: none;
+        text-align: center;
+        color: #fff;
+    }
+
+    .buttonSmall {
+        font-size: 0.87vw;
+        display: block;
+        width: 4.958vw;
+        height: 1.344vw;
+        background-color: #169dd9;
+        border-radius: 9px;
+        line-height: 1.344vw;
+        text-decoration: none;
+        text-align: center;
+        color: #fff;
+    }
+
+    .button:visited {
+        color: #fff;
+    }
+
+    .button:hover {
+        color: #fff;
+    }
+
+    form {
+        font-family: "FbOgenRegular", sans-serif;
+        padding-top: 2.5vw;
+    }
+
+    .input-container {
+        width: 26.198vw;
+        margin: 0 auto;
+    }
+
+    .input-wrap {
+        width: 35vw;
+        text-align: right;
+        font-size: 0.938vw;
+        color: #fff;
+    }
+
+    .input-wrap label {
+        font-size: 0.9vw !important;
+        color: RGB(0, 39, 96) !important;
+        font-weight: 700;
+        min-width: 7vw !important;
+    }
+
+    .radio-item label {
+        font-size: 0.9vw !important;
+        justify-content: rigcht;
+        display: flex;
+        text-align: right;
+        line-height: 1vw;
+
+    }
+
+    .input-wrap p {
+        margin: 0;
+        display: flex;
+        align-items: center;
+        /* Vertically center the items */
+        direction: rtl;
+    }
+
+    .input-wrap p input {
+        font-family: "FbOgenRegular", sans-serif;
+        height: 1.5vw;
+        line-height: 1.5vw;
+        width: 34.104vw;
+        font-size: 0.9vw;
+        border: none;
+        color: RGB(0, 39, 96) !important;
+        direction: rtl !important;
+        background-color: transparent;
+        border-bottom: 1px solid RGB(0, 39, 96) !important;
+        border-radius: 0;
+    }
+
+    *:focus {
+        outline: none;
+    }
+
+    .input-wrap-checkbox {
+        width: 26.198vw;
+        margin: 0 auto 2.344vw;
+        text-align: right;
+    }
+
+    .input-wrap-checkbox label {
+        color: #fff;
+        font-size: 0.938vw;
+        line-height: 1.458vw;
+        height: 1.458vw;
+        display: flex;
+        direction: rtl !important;
+    }
+
+    .input-wrap-checkbox label span {
+        color: #fff;
+        font-size: 0.938vw;
+        line-height: 1.458vw;
+        margin-right: 0.781vw;
+    }
+
+    .input-wrap-checkbox label input {
+        width: 1.458vw;
+        height: 1.458vw;
+        margin: 0;
+    }
+
+    .input-wrap-button {
+        height: 2.344vw;
+        text-align: center;
+    }
+
+    .input-wrap-button p {
+        margin: 0;
+    }
+
+    .input-wrap-button p button {
+        font-family: "FbOgenRegular", sans-serif;
+        font-size: 1.875vw;
+        height: 2.344vw;
+        width: 10.250vw;
+        line-height: 2.344vw;
+        color: #fff;
+        background-color: rgb(192, 156, 60);
+        border-radius: 9px;
+        border: none;
+        cursor: pointer;
+        margin-top: 10px !important;
+    }
+
+    .input-wrap-button p span {
+        display: block;
+        margin: 0 auto;
+    }
+
+    .input-wrap p select {
+        font-family: "FbOgenRegular", sans-serif;
+        height: 2.344vw;
+        line-height: 2.344vw;
+        border-radius: 9px;
+        padding: 0 1.042vw;
+        width: 100%;
+        font-size: 1.563vw;
+        border: none;
+        color: #fff;
+        direction: rtl !important;
+    }
+
+    .input-wrap textarea {
+        width: 100%;
+        background: transparent;
+        color: RGB(0, 39, 96) !important;
+        border-bottom: 1px solid RGB(0, 39, 96) !important;
+        font-family: "FbOgenRegular", sans-serif !important;
+        font-size: 0.9vw;
+        line-height: 30px;
+    }
+
+    .radio-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 15px 0;
+        border-bottom: 1px solid RGB(0, 39, 96) !important;
+    }
+
+    .radio-item {
+        flex: 1 1 33%;
+        /* This ensures 3 items per row, with flexible width */
+        width: 50%;
+        box-sizing: border-box;
+    }
+
+
+
+    input[type="radio"] {
+        width: 1vw;
+        height: 1vw;
+        margin-left: 0.5vw !important;
+    }
+
+    .input-wrap-button p button:disabled {
+        opacity: 0.6;
+    }
+
+    h2 {
+        color: rgb(184, 205, 51)
+    }
+
+    .input-wrap p span {
+        display: flex;
+        align-items: center;
+        position: relative;
+        color: red;
+        right: -10px;
+        font-size: 1.563vw;
+    }
+
+    .color-green {
+        color: rgb(184, 205, 51);
+        font-weight: bold;
+    }
+
+
+    .container {
+        text-align: center !important;
+        width: 100% !important;
+    }
+
+    form {
+        padding: 22vw 5vw 0vw 5vw !important;
+        text-align: center !important;
+        display: flex !important;
+        justify-content: center !important;
+    }
+
+    .thanks_panel {
+        text-align: center;
+        color: RGB(0, 39, 96) !important;
+    }
+
+    .thanks_title {
+        padding-top: 25vw;
+
+        h1 {
+            color: RGB(0, 39, 96) !important;
+        }
+
+    }
+
+    .thanks_cont {
+        font-size: 3vw;
+        line-height: 20px;
+        margin: 35px 0;
+        padding: 1vw 10vw;
+
+        p {
+            text-align: right;
+        }
+    }
+
+    @media only screen and (max-width: 768px) {
+
+        .input-wrap textarea {
+            font-size: 3.53vw;
+        }
+
+        .input-wrap label {
+            font-size: 4.638vw !important;
+        }
+
+        .radio-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 15px 0;
+            border-bottom: 1px solid RGB(0, 39, 96) !important;
+            padding: 2vw 0 !important;
+        }
+
+        .radio-item {
+            flex: 1 1 33%;
+            /* This ensures 3 items per row, with flexible width */
+            width: 50%;
+            box-sizing: border-box;
+        }
+
+        .radio-item-50 {
+            flex: 1 1 50%;
+            /* This ensures 3 items per row, with flexible width */
+            width: 50%;
+            box-sizing: border-box;
+        }
+
+        .button {
+            font-size: 6.800vw;
+            width: 100%;
+            margin-top: 9.867vw;
+            height: 9.867vw;
+            border-radius: 9px;
+            line-height: 9.867vw;
+        }
+
+
+
+        .input-wrap {
+            width: auto;
+            margin: 9.867vw;
+        }
+
+
+        .input-wrap p input {
+            height: 9.867vw;
+            line-height: 9.867vw;
+            width: 85.199vw;
+            font-size: 4.533vw;
+            border-radius: 0;
+        }
+
+        .input-wrap p select {
+            height: 9.867vw;
+            line-height: 9.867vw;
+            padding: 0 7.467vw;
+            width: 100%;
+            font-size: 8.533vw;
+        }
+
+        .input-wrap p select option {
+            width: 100%;
+            line-height: 6.867vw;
+            font-size: 5.533vw;
+        }
+
+        .input-wrap-checkbox {
+            width: 82.133vw;
+            margin-bottom: 9.867vw;
+            direction: rtl;
+        }
+
+        .input-wrap-checkbox label {
+            line-height: 5.533vw;
+            height: 5.533vw;
+            direction: rtl !important;
+
+
+        }
+
+        .input-wrap-checkbox label span {
+            font-size: 3.8vw;
+            line-height: 5.533vw;
+            height: 5.533vw;
+            margin-right: 2vw;
+
+        }
+
+        .input-wrap-checkbox label input {
+            width: 5.533vw;
+            height: 5.533vw;
+        }
+
+        .input-wrap-button p button {
+            font-size: 8.533vw;
+            height: 9.867vw;
+            width: 58.133vw;
+            line-height: 9.867vw;
+        }
+
+
+        .container {
+            text-align: center !important;
+            width: 100% !important;
+        }
+
+        form {
+            padding: 78vw 5vw 0vw 5vw !important;
+        }
+
+        .input-wrap-button {
+            height: 9.867vw;
+        }
+
+        .input-wrap-button p button {
+            margin-top: 0px !important;
+        }
+
+        .simple-page {
+            background-image: url(../img/erakazot_m.png) !important;
+            background-size: cover !important;
+            background-repeat: no-repeat !important;
+            height: 105vh;
+        }
+
+        .input-wrap label {
+            font-size: 4vw !important;
+            color: RGB(0, 39, 96) !important;
+        }
+
+        .radio-item label {
+            font-size: 3.5vw !important;
+            justify-content: right;
+            display: flex;
+            text-align: right;
+            line-height: 4vw;
+
+        }
+
+        .input-wrap {
+            margin: 1vw !important;
+        }
+
+
+        .input-wrap p input {
+            height: 5.867vw !important;
+            line-height: 5.867vw !important;
+            width: 85.199vw !important;
+            font-size: 3.533vw !important;
+        }
+
+        .input-wrap textarea {
+            font-size: 3.5vw !important;
+        }
+
+        input[type="radio"] {
+            width: 4.5vw !important;
+            height: 4.5vw !important;
+            margin-left: 2vw !important;
+
+        }
+
+        .required-asterisk {
+            font-size: 3.533vw !important;
+        }
+
+        .buttonSmall {
+            font-size: 3.87vw !important;
+            width: 15.958vw !important;
+            height: 7.344vw !important;
+            line-height: 7.344vw !important;
+        }
+
+        .fontsizeT {
+            font-size: 6.638vw !important;
+            text-align: center !important;
+            margin-top: 3vw !important;
+            color: RGB(0, 39, 96) !important;
+        }
+
+
+        .thanks_title {
+            padding-top: 100vw;
+        }
+
+        .thanks_cont {
+
+            font-size: 3.9vw !important;
+        }
+
+
+    }
+</style>
+
+<ion-view style="overflow-y: auto;" title="" aria-hidden="true">
+
+
+    <div class="simple-page">
+
+        <style>
+
+        </style>
+        <div class="container">
+
+
+            <form ng-submit="sendForm(1806)" ng-show="!formSent" name="myForm" aria-label="Contact form"
+                novalidate="novalidate">
+
+
+                <div>
+
+                    <div class="input-wrap">
+                        <label>שם מלא</label>
+                        <p>
+                            <input ng-model="myForm.FirstName" name="fn" class="form-input" required
+                                aria-required="true" aria-invalid="false" type="text">
+                            <span class="required-asterisk" ng-show="myForm.fn.$touched && myForm.fn.$invalid">*</span>
+                        </p>
+                    </div>
+
+                    <div class="input-wrap">
+                        <label>תעודת זהות</label>
+                        <p>
+                            <input ng-model="myForm.PersonalId" name="pi" class="form-input" required minlength="9" ng-pattern="/^\d*$/"
+                                aria-required="true" aria-invalid="false" type="text">
+                            <span class="required-asterisk" ng-show="myForm.pi.$touched && myForm.pi.$invalid">*</span>
+                        </p>
+                    </div>
+
+                    <div class="input-wrap">
+                        <label>טלפון נייד </label>
+                        <p>
+                            <input ng-model="myForm.Phone" name="ph" class="form-input" required minlength="10"
+                                aria-required="true" aria-invalid="false" type="number">
+                            <span class="required-asterisk" ng-show="myForm.ph.$touched && myForm.ph.$invalid">*</span>
+                        </p>
+                    </div>
+
+                    <div class="input-wrap">
+                        <label>דואר אלקטרוני</label>
+                        <p>
+                            <input ng-model="myForm.Email" name="ml" class="form-input" required aria-required="true"
+                                aria-invalid="false" type="email">
+
+                            <span class="required-asterisk"
+                                ng-show="myForm.ml.$touched && myForm.ml.$invalid || myForm.ml.$error.email ">*</span>
+                        </p>
+                    </div>
+
+                    <!-- <div class="input-wrap">
+                        <label>מספר מלווים ( עד 4 מלווים ) </label>
+                        <p>
+                            <input ng-model="myForm.Num1" name="nj" class="form-input" required aria-required="true"
+                                aria-invalid="false" type="number" max="4">
+                            <span class="required-asterisk" ng-show="myForm.nj.$touched && myForm.nj.$invalid">*</span>
+                        </p>
+                    </div> -->
+
+                    <div class="input-wrap">
+                        <div class="radio-group">
+                            <div class="radio-item-50">
+                                <label>
+                                    <input type="radio" ng-model="myForm.Category" name="category"
+                                        value="רכזת שירות לאומי-אזרחי" ng-required="true">רכזת שירות לאומי-אזרחי
+                                </label>
+                            </div>
+                            <div class="radio-item-50">
+                                <label>
+                                    <input type="radio" ng-model="myForm.Category" name="category"
+                                        value="סגל הגופים המוכרים" ng-required="true"> סגל הגופים המוכרים
+                                </label>
+                            </div>
+
+                            <div class="radio-item-50">
+                                <label>
+                                    <input type="radio" ng-model="myForm.Category" name="category"
+                                        value="מוזמן של רשות השירות הלאומי-אזרחי" ng-required="true">מוזמן של רשות
+                                    השירות הלאומי-אזרחי
+                                </label>
+                            </div>
+
+                            <span class="required-asterisk"
+                                ng-show="myForm.category.$touched && myForm.category.$invalid">*</span>
+                        </div>
+                    </div>
+
+                    <div class="input-wrap" ng-if="myForm.Category=='מוזמן של רשות השירות הלאומי-אזרחי'">
+                        <div class="input-wrap">
+                            <label>שם אירגון ותפקיד</label>
+                            <p>
+                                <input ng-model="myForm.txt1" name="ont" class="form-input" required
+                                    aria-required="true" aria-invalid="false" type="text">
+                                <span class="required-asterisk"
+                                    ng-show="myForm.ont.$touched && myForm.ont.$invalid">*</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="input-wrap"
+                        ng-if="myForm.Category=='משרת בשירות הלאומי-אזרחי'  ||  myForm.Category=='סגל הגופים המוכרים'">
+                        <div class="radio-group">
+                            <div class="radio-item">
+                                <label>
+                                    <input type="radio" ng-model="myForm.LastName" name="ln" value="האגודה להתנדבות"
+                                        ng-required="true">האגודה להתנדבות
+                                </label>
+                            </div>
+                            <div class="radio-item">
+                                <label>
+                                    <input type="radio" ng-model="myForm.LastName" name="ln" value="בת עמי"
+                                        ng-required="true"> בת עמי
+                                </label>
+                            </div>
+
+                            <div class="radio-item">
+                                <label>
+                                    <input type="radio" ng-model="myForm.LastName" name="ln" value="שלומית"
+                                        ng-required="true"> שלומית
+                                </label>
+                            </div>
+
+                            <div class="radio-item">
+                                <label>
+                                    <input type="radio" ng-model="myForm.LastName" name="ln" value="אופק"
+                                        ng-required="true"> אופק
+                                </label>
+                            </div>
+
+                            <div class="radio-item">
+                                <label>
+                                    <input type="radio" ng-model="myForm.LastName" name="ln" value="עמינדב"
+                                        ng-required="true">עמינדב
+                                </label>
+                            </div>
+                            <div class="radio-item">
+                                <label>
+                                    <input type="radio" ng-model="myForm.LastName" name="ln" value="של-שילה"
+                                        ng-required="true">של-שילה
+                                </label>
+                            </div>
+
+                            <div class="radio-item">
+                                <label>
+                                    <input type="radio" ng-model="myForm.LastName" name="ln" value="חיבור חדש"
+                                        ng-required="true">חיבור חדש
+                                </label>
+                            </div>
+
+                            <div class="radio-item">
+                                <label>
+                                    <input type="radio" ng-model="myForm.LastName" name="ln" value="שוויון חברתי"
+                                        ng-required="true"> שוויון חברתי
+                                </label>
+                            </div>
+
+                            <span class="required-asterisk" ng-show="myForm.ln.$touched && myForm.ln.$invalid">*</span>
+                        </div>
+                    </div>
+
+
+
+                    <div class="input-wrap-button">
+                        <!-- <div ng-show="myForm.$invalid" class="text3-padding" style="color: red;">אנא מלאו את כל שדות החובה</div> -->
+                        <p>
+                            <button type="submit" ng-disabled="myForm.$invalid || loading" ng-show="!formSent">הרשמה
+                            </button>
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+
+
+            </form>
+
+            <div class="thanks_panel" ng-show="formSent">
+                <div class="thanks_title">
+                    <h1>תודה, הרשמתך נקלטה מצפים לראותך. </h1>
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+    </div>
+
+</ion-view>

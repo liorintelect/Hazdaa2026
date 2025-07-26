@@ -1,0 +1,6 @@
+{
+  "appId": "com.intelect.app",
+  "appName": "Intelect",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

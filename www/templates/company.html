@@ -1,0 +1,785 @@
+<style>
+    .bg-org {
+        background-image: url(../img/bg-org.jpg);
+        background-repeat: no-repeat;
+        background-position: center 8.22916667vw;
+        background-size: 100% auto;
+        border-bottom: 1px solid transparent;
+        min-height: 100vh;
+        direction: rtl;
+    }
+
+    .site-main {
+        color: #fff !important;
+        font-family: Assistant, sans-serif !important;
+    }
+
+
+    main {
+        display: block;
+    }
+
+
+    .home-video {
+        width: 59.16666667vw;
+        height: 30.72916667vw;
+        border-radius: 1.66666667vw;
+        background: #0D2062;
+        box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+        margin: 0 auto;
+    }
+
+    .home-video iframe {
+        width: 56.25vw;
+        height: 27.8125vw;
+        border-radius: 0.625vw;
+        margin: 1.45833333vw;
+        overflow: hidden;
+    }
+
+    .home-title {
+        color: #F5A200;
+        text-align: center;
+        font-size: 4.375vw;
+        font-weight: 700;
+        margin: 3.64583333vw 0 0 10.41666667vw;
+        padding: 0;
+    }
+
+    .home-subheader {
+        text-align: center;
+        color: #FFF;
+        font-size: 2.08333333vw;
+        font-weight: 700;
+        letter-spacing: 0.02083333vw;
+        margin: 1.40625vw 10.9375vw 0 0;
+        padding: 0;
+    }
+
+    .home-infoblock {
+        display: flex;
+        align-items: start;
+        max-width: 65.45833333vw;
+        margin: 5.20833333vw auto 0;
+    }
+
+    .home-infoblock .decor {
+        width: 2.91666667vw;
+        height: 12.8125vw;
+        margin-top: -2.34375vw;
+    }
+
+    .home-infoblock h2 {
+        margin: 0.625vw 1.40625vw 0;
+        font-size: 2.60416667vw;
+        font-weight: 600;
+        min-width: 15.88541667vw;
+        text-align: right;
+        line-height: 1.2;
+        color: #fff !important;
+    }
+
+
+
+    .text {
+        color: #fff;
+        font-size: 2.500vw;
+        line-height: 2.500vw;
+        text-align: center;
+    }
+
+    .home-infoblock .text {
+        text-align: right;
+    }
+
+    .home-infoblock p {
+        font-size: 1.14583333vw;
+        font-weight: 600;
+        line-height: 1.5;
+        margin-bottom: 1.14583333vw;
+    }
+
+    #hiddenText {
+        overflow: hidden;
+        display: none;
+    }
+
+    .home-infoblock .btn-orange {
+        width: 9.21875vw;
+        height: 2.1875vw;
+        line-height: 2.1875vw;
+        border-radius: 1.04166667vw;
+        color: #000;
+        text-align: center;
+        font-size: 0.78125vw;
+        font-weight: 400;
+        background-color: #F5A200;
+        display: block;
+        text-decoration: none;
+    }
+
+    .home-infoblock.with-image .image {
+        min-width: 22.23958333vw;
+        width: 22.23958333vw;
+        height: 14.375vw;
+        border-radius: 0.9375vw;
+        border: 1px solid #000;
+        box-shadow: 0 0.20833333vw 0.20833333vw 0 rgba(0, 0, 0, 0.25);
+        overflow: hidden;
+    }
+
+
+    .org-header {
+        display: flex;
+        justify-content: stretch;
+        align-items: center;
+        max-width: 76.5625vw;
+        margin: 2.29166667vw auto 0;
+        direction: ltr;
+    }
+
+    .comp-org-logo {
+        padding: 1.66666667vw;
+        width: 11.25vw;
+        height: 11.25vw;
+        border-radius: 10.41666667vw;
+        background: #fff;
+        display: flex;
+        box-sizing: border-box;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .comp-org-logo img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+
+    #addToFav {
+        max-width: 62.23958333vw;
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    #addToFav .simplefavorite-button {
+        background: url(../images/btn-fav.png) no-repeat;
+        background-size: 100% 100%;
+        width: 6.875vw;
+        height: 1.61458333vw;
+        text-indent: -200vw;
+        overflow: hidden;
+        border: 0;
+        cursor: pointer;
+    }
+
+    [class^="sf-icon-"],
+    [class*=" sf-icon-"] {
+        font-family: 'favorites' !important;
+        speak: none;
+        font-style: normal;
+        font-weight: normal;
+        font-variant: normal;
+        text-transform: none;
+        line-height: 1;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .org-title {
+        border-radius: 5vw 0;
+        border: 1px solid #FFF;
+        box-shadow: 0 0.20833333vw 0.20833333vw 0 rgba(0, 0, 0, 0.25);
+        padding: 0 3.22916667vw;
+        height: 9.11458333vw;
+        width: 35.52083333vw;
+        flex-grow: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 4.16666667vw 0 1.5625vw;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+    .org-title h1 {
+        color: #fff;
+        font-family: Assistant, sans-serif;
+        font-size: 3.125vw;
+        font-weight: 700;
+        line-height: 1;
+        margin: 0;
+        padding: 0 0 0.78125vw;
+    }
+
+    .logos-5 {
+        background: url(/img/banner-5.png) no-repeat;
+        background-size: 100% 100%;
+        width: 18.01041667vw;
+        height: 9.21875vw;
+        margin-bottom: -2.23958333vw;
+    }
+
+    .bg-green {
+        background-color: #B5D000;
+    }
+
+    .editor-styles-wrapper,
+    .entry-content {
+        counter-reset: footnotes;
+    }
+
+    .entry-content {
+        color: #fff;
+        font-family: Assistant, sans-serif;
+        font-size: 1.04166667vw;
+        font-weight: 600;
+        line-height: 1.5;
+    }
+
+    .video-and-about {
+        max-width: 63.80208333vw;
+        margin: 4.84375vw auto 1.25vw;
+        display: flex;
+        gap: 3.02083333vw;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .org-about {
+        width: 25.52083333vw;
+    }
+
+    .org-about p {
+        margin: 0.52083333vw 0;
+    }
+
+    .org-video {
+        width: 35.20833333vw;
+        height: 19.42708333vw;
+        border-radius: 2.8125vw;
+        overflow: hidden;
+    }
+
+    .org-video img {
+        min-width: 100%;
+    }
+
+    .org-video iframe {
+        width: 100%;
+        height: 100%;
+    }
+
+
+
+
+    .org-text-block.org-vacancies {
+        max-width: 36.45833333vw;
+    }
+
+    .org-text-block {
+        padding: 4.16666667vw 0 4.16666667vw;
+        position: relative;
+        margin: 0 auto;
+    }
+
+    .org-text-block-heading {
+        text-align: center;
+    }
+
+    .org-text-block-heading h2 {
+        margin: 0 0 1.04166667vw;
+        font-size: 1.82291667vw;
+        line-height: 1;
+        font-weight: 700;
+    }
+
+    .green {
+        color: #B5D000;
+    }
+
+    .org-text-block-content {
+        border-top: 1px solid #fff;
+        text-align: center;
+    }
+
+    .org-text-block:after {
+        content: '';
+        position: absolute;
+        background: url(../images/org-decor.png) no-repeat;
+        background-size: 100% 100%;
+        width: 2.91666667vw;
+        height: 12.8125vw;
+        right: -3.38541667vw;
+        top: 0.52083333vw;
+    }
+
+    .org-text-block.org-contacts {
+        max-width: 55.52083333vw;
+        padding-left: 30.67708333vw;
+        box-sizing: border-box;
+        min-height: 19.79166667vw;
+    }
+
+    .org-text-block-heading.org-contacts-heading {
+        text-align: right;
+    }
+
+    .org-text-block-heading.org-contacts-heading .comp-org-logo {
+        padding: 1.40625vw;
+        width: 9.58333333vw;
+        height: 9.58333333vw;
+        float: left;
+        margin: -1.875vw 0 -8.59375vw -9.58333333vw;
+    }
+
+    .comp-org-logo img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+
+    .org-text-block-heading h2 {
+        margin: 0 0 1.04166667vw;
+        font-size: 1.82291667vw;
+        line-height: 1;
+        font-weight: 700;
+    }
+
+    .org-text-block-content.org-contacts-content {
+        text-align: right;
+        padding: 0.52083333vw 0;
+        line-height: 1.5;
+    }
+
+    .org-text-block-content.org-contacts-content p {
+        margin: 0;
+    }
+
+    .org-text-block-content.org-contacts-content a {
+        color: #fff;
+        text-decoration: none;
+    }
+
+    .org-text-block-content.org-contacts-content .link-phone:after {
+        content: '';
+        display: inline-block;
+        width: 1.30208333vw;
+        height: 1.30208333vw;
+        margin-bottom: -0.26041667vw;
+        background-image: url(../images/i-phone.svg);
+        background-position: center bottom;
+        background-repeat: no-repeat;
+        background-size: contain;
+    }
+
+    .org-text-block-content.org-contacts-content .link-fb,
+    .org-text-block-content.org-contacts-content .link-ig,
+    .org-text-block-content.org-contacts-content .link-url,
+    .org-text-block-content.org-contacts-content .link-mail,
+    .org-text-block-content.org-contacts-content .link-tt {
+        /* text-overflow: ellipsis; */
+        white-space: nowrap;
+        max-width: 100%;
+        overflow: hidden;
+        direction: ltr;
+    }
+
+    .org-text-block-content.org-contacts-content a {
+        color: #fff;
+        text-decoration: none;
+    }
+
+    .org-text-block:after {
+        content: '';
+        position: absolute;
+        background: url(../images/org-decor.png) no-repeat;
+        background-size: 100% 100%;
+        width: 2.91666667vw;
+        height: 12.8125vw;
+        right: -3.38541667vw;
+        top: 0.52083333vw;
+    }
+
+    .org-text-block.org-more {
+        max-width: 68.125vw;
+        padding-right: 38.28125vw;
+        box-sizing: border-box;
+        margin-top: -5.20833333vw;
+    }
+
+    .org-text-block-heading.org-more-heading {
+        text-align: right;
+    }
+
+    .org-text-block-heading h2 {
+        margin: 0 0 1.04166667vw;
+        font-size: 1.82291667vw;
+        line-height: 1;
+        font-weight: 700;
+    }
+
+    .org-text-block-content.org-more-content {
+        text-align: right;
+    }
+
+    .org-text-block.org-more:after {
+        margin-right: 38.28125vw;
+    }
+
+    .org-text-block:after {
+        content: '';
+        position: absolute;
+        background: url(/img/org-decor.png) no-repeat;
+        background-size: 100% 100%;
+        width: 2.91666667vw;
+        height: 12.8125vw;
+        right: -3.38541667vw;
+        top: 0.52083333vw;
+    }
+
+    .org-text-block-content.org-contacts-content .link-phone:after {
+        content: '';
+        display: inline-block;
+        width: 1.30208333vw;
+        height: 1.30208333vw;
+        margin-bottom: -0.26041667vw;
+        background-image: url(/img/i-phone.svg);
+        background-position: center bottom;
+        background-repeat: no-repeat;
+        background-size: contain;
+    }
+
+    .org-text-block-content.org-contacts-content a:hover {
+        text-decoration: underline;
+    }
+
+    .org-footer {
+        width: 79.6875vw;
+        margin: 0 auto 9.375vw;
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+        border-top: 1px solid #0066CF;
+        border-bottom: 1px solid #0066CF;
+        color: #fff;
+        font-family: Assistant, sans-serif;
+        font-size: 0.83333333vw;
+    }
+
+    .org-footer>div {
+        min-width: 9.89583333vw;
+    }
+
+    .footer-logo img {
+        max-width: 20.83333333vw;
+    }
+
+    .org-footer h6 {
+        color: #BACD00;
+        font-size: 0.83333333vw;
+        font-weight: 400;
+        margin-bottom: 1.40625vw;
+    }
+
+    .org-footer ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .org-footer li {
+        margin-bottom: 1.40625vw;
+    }
+
+    .org-footer a,
+    .org-footer a:visited {
+        color: #fff;
+        text-decoration: none;
+    }
+
+
+    @media (max-width: 1024px) {
+
+        .desktop {
+            display: none !important;
+        }
+
+        .mobile {
+            display: block !important;
+        }
+
+        .bg-org {
+            background-size: cover !important;
+        }
+
+        .comp-org-logo {
+            padding: 2.666667vw !important;
+            border-radius: 10.41666667vw !important;
+            background: #fff;
+            box-sizing: border-box;
+            width: 21.208333vw !important;
+            height: 17.208333vw !important;
+        }
+
+        .comp-header {
+            max-width: 100% !important;
+            width: 100% !important;
+            align-items: start !important;
+            margin: 0 !important;
+            padding: 0 4vw !important;
+            flex-wrap: wrap !important;
+            box-sizing: border-box !important;
+            display: flex;
+            justify-content: center;
+        }
+
+        .comp-logo {
+            max-width: 50.73333333vw;
+            width: 79.73333333vw;
+        }
+
+        .cat-title {
+            border: 1px solid #FFF;
+            box-sizing: border-box;
+            font-family: Assistant, sans-serif;
+            margin-bottom: 1vw;
+            border-radius: 10.93333333vw 0;
+            box-shadow: 0 1.06666667vw 1.06666667vw 0 rgba(0, 0, 0, 0.25);
+            padding: 0 5.33333333vw;
+            height: auto;
+            width: 100%;
+            margin-right: 2vw;
+        }
+
+        .cat-title h1 {
+            font-size: 9.33333333vw;
+            font-weight: 700;
+            line-height: 10.66666667vw;
+            text-align: center;
+            color: #FFF;
+        }
+
+        .org-video {
+
+            width: 84.8vw !important;
+            height: 44.666667vw !important;
+            bottom: 0;
+            right: -13.86666667vw !important;
+            border-radius: 1.8vw !important;
+            border: 8px solid !important;
+            box-shadow: 0 1.06666667vw 1.06666667vw 0 rgba(0, 0, 0, 0.25);
+            color: #0D2062;
+        }
+
+        .org-about {
+            width: 90.52083333vw;
+            display: flex;
+            align-items: start;
+
+            img {
+                width: 7.916667vw;
+                height: 19.8125vw;
+            }
+        }
+
+        .org-about p {
+            font-size: 3.8vw !important;
+            margin-right: 2vw !important;
+            /* font-weight: 600; */
+            line-height: 1.3;
+            margin-bottom: 1.14583333vw;
+            text-align: right;
+        }
+
+        .comp-header-logo {
+            display: flex;
+            width: 100vw;
+            padding: 0 4vw;
+        }
+
+        .text {
+
+            a {
+                color: #FFF;
+            }
+
+            h2 {
+                font-size: 5vw;
+                text-align: right;
+                margin: 0 2vw;
+            }
+        }
+    }
+</style>
+
+
+
+
+
+<ion-view style="overflow-y: auto;" title="יריד ההכוון לשירות הלאומי">
+    <div class="bg-org">
+        <div sherut-header></div>
+
+        <div class="desktop">
+
+            <article id="post-270"
+                class="post-270 post type-post status-publish format-standard hentry category-security">
+                <header class="org-header">
+                    <div class="comp-org-logo"><img src="/img/sherut/logo/{{company.Logo}}"
+                            alt="{{company.EventDetails}}">
+                    </div>
+                    <div class="mobile-only" id="addToFav"><button class="simplefavorite-button" data-postid="270"
+                            data-siteid="1" data-groupid="1" data-favoritecount="1" style="">מעוניין בתפקיד <i
+                                class="sf-icon-star-empty"></i></button></div>
+                    <div class="org-title">
+                        <h1>{{company.EventDetails}}</h1>
+                    </div>
+                    <a ui-sref="app.home">
+                        <div class="logos-5"></div>
+                    </a>
+                </header><!-- .entry-header -->
+
+                <div class="entry-content org-content">
+                    <div class="video-and-about">
+                        <div class="org-about">
+                            <p>{{company.EventDescription}} </p>
+                        </div>
+                        <div class="org-video" ng-if="youtubeVideo">
+                            <iframe ng-src="{{ youtubeVideo }}" title="דווקא עכשיו" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen=""></iframe>
+                        </div>
+                        
+                        <div class="" ng-if="imageEx">
+                            <img ng-src="{{imageEx}}" />
+                        </div>
+
+                        <div class="org-video" ng-if="!youtubeVideo && !imageEx">
+                            <img ng-src="/img/sherut/{{defaultImageCategory}}" />
+                        </div>
+                    </div>
+                    <div id="addToFav"><button class="simplefavorite-button" data-postid="270" data-siteid="1"
+                            data-groupid="1" data-favoritecount="1" style="">מעוניין בתפקיד <i
+                                class="sf-icon-star-empty"></i></button></div>
+
+                    <div class="org-vacancies org-text-block" ng-show="company.txt1">
+                        <div class="org-vacancies-heading org-text-block-heading">
+                            <h2 class="green">
+                                תפקידים המוצעים בעמותה
+                            </h2>
+                        </div>
+                        <div class="org-vacancies-content org-text-block-content">
+                            <p>{{company.txt1}}</p>
+                        </div>
+                    </div>
+
+                    <div class="org-contacts org-text-block">
+                        <div class="org-contacts-heading org-text-block-heading">
+                            <div class="comp-org-logo"><img src="/img/sherut/logo/{{company.Logo}}"
+                                    alt="{{company.EventDetails}}">
+                            </div>
+                            <h2 class="green">
+                                פרטי קשר
+                            </h2>
+                        </div>
+                        <div class="org-contacts-content org-text-block-content">
+                            <p class="link-phone">
+                                <a href="tel:0{{company.Phone}}">0{{company.Phone}}</a>
+                            </p>
+                            <p class="link-mail"><a href="mailto:{{company.Email}}">{{company.Email}}</a></p>
+
+                            <p class="link-url" ng-repeat="it in company.txt3.split(',')">
+                                <a href="{{it}}" target="_blank">{{it}}</a>
+                                <br />
+                            </p>
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </article>
+        </div>
+
+
+        <div class="mobile">
+
+            <div class="comp-header">
+                <div class="comp-logo">
+                    <a ui-sref="app.home"><img src="/img/banner-5.png"></a>
+                </div>
+
+                <div class="comp-header-logo">
+                    <div class="comp-in-cat comp-org-logo">
+                        <img ng-src="/img/sherut/logo/{{company.Logo}}" alt="{{company.EventDetails}}">
+                    </div>
+                    <div class="cat-title">
+                        <h1>{{company.EventDetails}}</h1>
+                    </div>
+                </div>
+
+
+                <div class="org-video" ng-if="youtubeVideo">
+                    <iframe ng-src="{{ youtubeVideo }}" title="דווקא עכשיו" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen=""></iframe>
+                </div>
+
+                <div class="org-video" ng-if="!youtubeVideo">
+                    <img ng-src="/img/sherut/{{defaultImageCategory}}" />
+                </div>
+
+                <div class="org-about" ng-show="company.EventDescription">
+                    <img class="decor" src="/img/dcor2.png" alt="decor">
+                    <div class="text">
+                        <p>
+                            {{company.EventDescription}}
+                        </p>
+                    </div>
+                </div>
+
+                <div class="org-about" ng-show="company.txt1">
+                    <img class="decor" src="/img/dcor2.png" alt="decor">
+                    <div class="text">
+                        <h2 class="green">
+                            תפקידים המוצעים בעמותה
+                        </h2>
+                        <p>
+                            {{company.txt1}}
+                        </p>
+                    </div>
+                </div>
+
+                <div class="org-about">
+                    <img class="decor" src="/img/dcor2.png" alt="decor">
+                    <div class="text">
+                        <h2 class="green">
+                            פרטי קשר
+                        </h2>
+                        <p class="link-phone">
+                            <a href="tel:0{{company.Phone}}">0{{company.Phone}}</a>
+                        </p>
+                        <p class="link-mail"><a href="mailto:{{company.Email}}">{{company.Email}}</a></p>
+
+                        <p class="link-url" ng-repeat="it in company.Txt3.split(',')">
+                            <a href="{{it}}" target="_blank">{{it}}</a>
+                            <br />
+                        </p>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+
+
+
+        <div i-footer class="desktop"></div>
+
+    </div>
+    
+
+
+
+</ion-view>

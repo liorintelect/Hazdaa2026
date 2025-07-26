@@ -1,0 +1,584 @@
+<style>
+    @media (min-width: 1024px) {
+        .mobile-only {
+            display: none !important;
+        }
+
+        #menu-user-menu {
+            display: flex !important;
+        }
+    }
+</style>
+
+
+<!-- 
+---------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------- -->
+<style>
+    body.rtl * {
+        direction: rtl;
+    }
+
+    .bg-org {
+        background-image: url(../img/bg-org.jpg);
+        background-repeat: no-repeat;
+        background-position: center 8.22916667vw;
+        background-size: 100% auto;
+        border-bottom: 1px solid transparent;
+        min-height: 100vh;
+        direction: rtl;
+    }
+
+    .site-main {
+        color: #fff !important;
+        font-family: Assistant, sans-serif !important;
+    }
+
+
+
+    main {
+        display: block;
+    }
+
+    .search-and-logos {
+        height: 5.3125vw;
+        padding: 0 1.71875vw;
+        background: #fff;
+        display: flex;
+        /* justify-content: space-between; */
+    }
+
+    .header-logos {
+        display: flex;
+        gap: 1.04166667vw;
+
+        img {
+            max-height: 5.3125vw !important;
+        }
+    }
+
+    img {
+        height: auto;
+        max-width: 100%;
+    }
+
+    .login-and-search {
+        display: flex;
+        gap: 0.625vw;
+        align-items: center;
+    }
+
+    .header-search .search-form {
+        padding: 0;
+        line-height: 1vw;
+    }
+
+    .header-search {
+        width: 24.47916667vw;
+        height: 2.91666667vw;
+        line-height: 2.91666667vw;
+        border-radius: 1.45833333vw;
+        border: 1px solid #169DD9;
+        display: flex;
+    }
+
+    .screen-reader-text {
+        border: 0 !important;
+        height: 28px !important;
+        margin-right: 10px !important;
+        padding: 0 !important;
+        position: absolute !important;
+        width: 28px !important;
+        word-wrap: normal !important;
+        color: #169DD9;
+        font-weight: bold !important;
+        cursor: pointer;
+        display: none;
+        font-size: 1.1vw;
+    }
+
+    .header-search .search-field {
+        width: calc(100% - 80* 0.05208333vw);
+        font-size: 0.9375vw;
+        height: 2.91666667vw;
+        line-height: 2.91666667vw;
+        background: transparent;
+        border: 0 !important;
+        padding: 0 15px;
+        text-align: right;
+        margin-right: 10px;
+    }
+
+    .header-search .search-submit {
+        background-image: url(../img/icon-search.png);
+        background-repeat: no-repeat;
+        background-size: 1.61458333vw 1.92708333vw;
+        background-position: center center;
+        background-color: transparent;
+        border: 0;
+        margin: 0;
+        padding: 0;
+        height: 2.91666667vw;
+        width: 2.91666667vw;
+        text-indent: -200vw;
+        overflow: hidden;
+        cursor: pointer;
+        float: right;
+    }
+
+
+
+
+
+    /* ----NAV -------- */
+
+
+
+
+    .text {
+        color: #fff;
+        font-size: 2.500vw;
+        line-height: 2.500vw;
+        text-align: center;
+    }
+
+    .home-infoblock .text {
+        text-align: right;
+    }
+
+    .home-infoblock p {
+        font-size: 1.14583333vw;
+        font-weight: 600;
+        line-height: 1.5;
+        margin-bottom: 1.14583333vw;
+    }
+
+    #hiddenText {
+        overflow: hidden;
+        display: none;
+    }
+
+    .home-infoblock .btn-orange {
+        width: 9.21875vw;
+        height: 2.1875vw;
+        line-height: 2.1875vw;
+        border-radius: 1.04166667vw;
+        color: #000;
+        text-align: center;
+        font-size: 0.78125vw;
+        font-weight: 400;
+        background-color: #F5A200;
+        display: block;
+        text-decoration: none;
+    }
+
+    .home-infoblock.with-image .image {
+        min-width: 22.23958333vw;
+        width: 22.23958333vw;
+        height: 14.375vw;
+        border-radius: 0.9375vw;
+        border: 1px solid #000;
+        box-shadow: 0 0.20833333vw 0.20833333vw 0 rgba(0, 0, 0, 0.25);
+        overflow: hidden;
+    }
+
+
+
+    .org-logo img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+
+    .org-logo {
+        padding: 1.66666667vw;
+        width: 11.25vw;
+        height: 11.25vw;
+        border-radius: 10.41666667vw;
+        background: #fff;
+        display: flex;
+        box-sizing: border-box;
+        align-items: center;
+        justify-content: center;
+    }
+
+    */ .org-footer {
+        width: 79.6875vw;
+        margin: 0 auto 9.375vw;
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+        border-top: 1px solid #0066CF;
+        border-bottom: 1px solid #0066CF;
+        color: #fff;
+        font-family: Assistant, sans-serif;
+        font-size: 0.83333333vw;
+    }
+
+    .org-footer>div {
+        min-width: 9.89583333vw;
+    }
+
+    .footer-logo img {
+        max-width: 20.83333333vw;
+    }
+
+    .org-footer h6 {
+        color: #BACD00;
+        font-size: 0.83333333vw;
+        font-weight: 400;
+        margin-bottom: 1.40625vw;
+    }
+
+    .org-footer ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .org-footer li {
+        margin-bottom: 1.40625vw;
+    }
+
+    .org-footer a,
+    .org-footer a:visited {
+        color: #fff;
+        text-decoration: none;
+    }
+
+    .mobile {
+        display: none !important;
+    }
+
+    .header-search label {
+
+        display: flex;
+    }
+
+    .nav-header {
+        display: flex;
+        justify-content: right;
+        padding: 0px;
+        font-weight: 700;
+        font-size: 0.9vw;
+        font-weight: bold;
+        box-shadow: 0.72916667vw 0.36458333vw 0.52083333vw 0.15625vw rgba(0, 0, 0, 0.25);
+        background: linear-gradient(270deg, #07529c 0%, rgba(2, 30, 114, 0) 15.52%, rgba(2, 30, 114, 0) 56.09%, #021E72 100%), #169DD9;
+        height: 2.9vw;
+        line-height: 1.875vw;
+        color: #fff;
+        font-family: Assistant, sans-serif;
+        font-size: 0.88541667vw;
+        font-weight: 700;
+
+        button {
+            font-size: 1.14vw;
+            font-weight: bold;
+        }
+    }
+
+    .sidebar {
+        width: 10vw !important;
+        opacity: 0.8 !important;
+        background-color: #0D2062 !important;
+        color: white;
+        position: fixed;
+        left: -400px;
+        /* Start off-screen */
+        top: 0;
+        transition: right 0.3s ease;
+        border-radius: 0 0 20px 20px;
+        text-align: center;
+        border: 0 solid transparent;
+        border-left: 1px solid white;
+        border-right: 1px solid white;
+        border-bottom: 1px solid white;
+
+    }
+
+    .sidebar.open {
+        left: 0;
+        position: relative;
+    }
+
+    .sidebar-title {
+        font-weight: bold;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    .navbar {
+        display: flex;
+        flex-direction: column;
+        font-size:1.1vw !important;
+    }
+
+    .navbar ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+    }
+
+
+    .navbar a {
+        color: white;
+        text-decoration: none;
+        display: block;
+        /* Make links block-level to fill entire width */
+        transition: background-color 0.3s;
+        border-radius: 4px;
+    }
+
+    .navbar a:hover {
+        background-color: #0066CF;
+    }
+
+    ul li:last-child {
+        margin-bottom: 12px;
+        /* Adjust the value as needed */
+    }
+
+    .main-content {
+
+        height: 2.9vw;
+    }
+
+    .toggle-btn {
+        background-color: transparent;
+        color: white;
+        border: none;
+        padding: 10px;
+        cursor: pointer;
+        margin-left: 20px;
+        display: block;
+    }
+
+    .toggle-btn:hover {
+        background-color: transparent;
+    }
+
+    .nav-item {
+        margin-right: 10px;
+        width: 12vw !important;
+    }
+</style>
+
+
+
+
+<style>
+    @media (max-width: 1024px) {
+
+
+
+        .header-logos {
+
+            gap: 3.041667vw;
+
+            img {
+                max-height: 12.3125vw !important;
+            }
+        }
+
+        .search-and-logos {
+            height: 12.3125vw !important;
+            padding: 1.71875vw !important;
+        }
+
+        .login-and-search {
+            text-align: center;
+            justify-content: center;
+        }
+
+        .header-search {
+            width: 85vw;
+            height: 8vw;
+        }
+
+        .header-search .search-field {
+            font-size: 4vw;
+            height: 5.916667vw;
+            margin-right: 40px;
+        }
+
+        .header-search .search-submit {
+
+            height: 6.916667vw;
+            width: 6.916667vw;
+            background-size: 7.614583vw 7.927083vw;
+            margin-left: 10px;
+
+        }
+
+        .screen-reader-text {
+            height: 8vw !important;
+            width: 5vw !important;
+            line-height: 7vw;
+            font-size: 3vw;
+
+        }
+
+
+
+        .main-content {
+            height: 8.9vw !important;
+        }
+
+        .nav-item {
+            margin: 0 5vw !important;
+            width: 100% !important;
+        }
+
+        .nav-header {
+
+            justify-content: center !important;
+            height: 8.9vw;
+            font-size: 4.3vw !important;
+
+
+            button {
+                font-size: 4.3vw !important;
+                padding: 0 3vw !important;
+                line-height: 8vw !important;
+
+            }
+        }
+
+        .navbar a {
+            font-size: 4vw !important;
+            padding: 3vw !important;
+        }
+
+        .sidebar {
+            width: 40vw !important;
+        }
+
+        .home-logo {
+            width: 60.291667vw;
+            height: 32.072917vw;
+            margin: 1.30208333vw auto 0;
+        }
+
+        .home-video {
+            width: 80.166667vw;
+            height: 39.729167vw;
+        }
+
+        .home-video iframe {
+            width: 80.25vw;
+            height: 36.8125vw;
+
+        }
+
+        .home-title {
+            font-size: 7.375vw;
+        }
+
+        .home-subheader {
+            font-size: 4.083333vw;
+        }
+
+
+
+        .desktop {
+            display: none !important;
+        }
+
+        .mobile {
+            display: block !important;
+        }
+
+        .home-cat {
+            flex-direction: unset !important;
+        }
+
+        .toggle-btn {
+           font-size: 4.5vw !important;
+        }
+
+        /* .home-cat-heading {
+
+                position: absolute;
+                top: 10px;
+                left: 50%;
+                transform: translateX(-50%);
+                color: white;
+                font-size: 20px;
+                font-weight: bold;
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+                TEXT-ALIGN: center;
+                WHITE-SPACE: NOWRAP;
+            } */
+    }
+</style>
+
+
+
+
+
+
+
+<div class="main-header">
+    <div class="search-and-logos">
+        <a ui-sref="app.home">
+            <div class="header-logos">
+                <img class="logo" src="/img/logos-2.png" alt="">
+                <img class="logo" src="/img/logos-1.png" alt="">
+                <img class="logo" src="/img/logos-3.png" alt="">
+                <img class="logo" src="/img/logos-4.png" alt="">
+            </div>
+        </a>
+        <div class="login-and-search desktop">
+            <div class="header-search">
+
+                <span class="screen-reader-text" ng-style="{'display': searchQuery != '' ? 'block' : 'none'}"
+                    ng-click="searchQuery = null">X</span>
+                <input type="text" class="search-field" placeholder="חיפוש …" ng-model="searchQuery">
+                <input type="button" class="search-submit" ng-click="performSearch(searchQuery)" />
+            </div>
+        </div>
+    </div>
+    <div class="search-and-logos mobile">
+        <div class="login-and-search ">
+            <div class="header-search">
+                <span class="screen-reader-text" ng-style="{'display': searchQuery != '' ? 'block' : 'none'}"
+                    ng-click="searchQuery = null">X</span>
+                <input type="text" class="search-field" placeholder="חיפוש …" ng-model="searchQuery">
+                <input type="button" class="search-submit" ng-click="performSearch(searchQuery)" />
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="nav-header">
+
+    <div class="nav-item">
+        <div class="main-content">
+            <button class="toggle-btn" ng-click="toggleSidebar($event, 0)">תחומי פעילות</button>
+        </div>
+        <div class="sidebar" ng-class="{'open': isSidebarOpen[0]}" ng-click="toggleSidebar($event, 0)">
+            <nav class="navbar">
+                <ul>
+                    <li ng-repeat="item in navItems1">
+                        <a ui-sref="{{item.link}}">{{item.name}}</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="nav-item">
+        <div class="main-content">
+            <button class="toggle-btn" ng-click="toggleSidebar($event, 1)">עמותות</button>
+        </div>
+        <div class="sidebar" ng-class="{'open': isSidebarOpen[1]}" ng-click="toggleSidebar($event, 1)">
+            <nav class="navbar">
+                <ul>
+                    <li ng-repeat="item in navItems2">
+                        <a ui-sref="{{item.link}}">{{item.name}}</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</div>
